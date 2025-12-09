@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart - FitPoint</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-left">
+      <a class="logo" href="index.html">
+        <img src="assets/leaf.svg" alt="logo"/>
+        <i class="fas fa-seedling logo-icon" aria-hidden="true" style="color:var(--accent);margin-left:6px"></i>
+        <span>FitPoint</span>
+      </a>
+    </div>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="services.html">Services</a>
+      <a href="blog.html">Blog</a>
+      <a href="team.html">Team</a>
+      <a href="faq.html">FAQ</a>
+      <a href="contact.html">Contact</a>
+      <a href="cart.html" class="cta">Cart</a>
+    </div>
+  </nav>
+
+    <main class="container" style="padding-top: 6rem;">
+        <h1>Your Cart</h1>
+        <div id="cart-items">
+            <!-- Cart items will be dynamically loaded here -->
+        </div>
+        <div class="cart-total">
+            <p id="cart-total">Total: $0.00</p>
+            <button class="btn btn-primary" disabled>Checkout</button>
+        </div>
+    </main>
+
+    <script src="data_clean.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

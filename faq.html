@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>FAQ — FitPoint</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-left">
+      <a class="logo" href="index.html">
+        <img src="assets/leaf.svg" alt="logo"/>
+        <i class="fas fa-seedling logo-icon" aria-hidden="true" style="color:var(--accent);margin-left:6px"></i>
+        <span>FitPoint</span>
+      </a>
+    </div>
+    <div class="nav-links">
+      <a href="index.html"><i class="fas fa-home"></i> Home</a>
+      <a href="menu.html"><i class="fas fa-utensils"></i> Menu</a>
+      <a href="gallery.html"><i class="fas fa-images"></i> Gallery</a>
+      <a href="services.html"><i class="fas fa-concierge-bell"></i> Services</a>
+      <a href="blog.html"><i class="fas fa-blog"></i> Blog</a>
+      <a href="team.html"><i class="fas fa-users"></i> Team</a>
+      <a href="faq.html"><i class="fas fa-question-circle"></i> FAQ</a>
+      <a href="contact.html"><i class="fas fa-envelope"></i> Contact</a>
+      <a href="cart.html" class="cta"><i class="fas fa-shopping-cart"></i> Cart</a>
+    </div>
+  </nav>
+
+  <main class="container">
+    <h1>Frequently Asked Questions</h1>
+    <div style="margin-top:18px;display:flex;flex-direction:column;gap:12px">
+      <div style="background:var(--card);padding:20px;border-radius:12px;display:flex;gap:15px;align-items:flex-start">
+        <i class="fas fa-leaf fa-2x" style="color:var(--accent)"></i>
+        <div>
+          <strong style="display:block;margin-bottom:8px;font-size:1.1em">Do you offer vegetarian options?</strong>
+          <p style="color:var(--muted)">Yes — many meals are vegetarian or can be adapted.</p>
+        </div>
+      </div>
+      <div style="background:var(--card);padding:20px;border-radius:12px;display:flex;gap:15px;align-items:flex-start">
+        <i class="fas fa-calendar-alt fa-2x" style="color:var(--accent)"></i>
+        <div>
+          <strong style="display:block;margin-bottom:8px;font-size:1.1em">Can I schedule weekly meals?</strong>
+          <p style="color:var(--muted)">Currently mock-only; in production we would support subscriptions.</p>
+        </div>
+      </div>
+      <div style="background:var(--card);padding:20px;border-radius:12px;display:flex;gap:15px;align-items:flex-start">
+        <i class="fas fa-truck fa-2x" style="color:var(--accent)"></i>
+        <div>
+          <strong style="display:block;margin-bottom:8px;font-size:1.1em">Do you deliver?</strong>
+          <p style="color:var(--muted)">Yes! We deliver to all areas within the city limits.</p>
+        </div>
+      </div>
+      <div style="background:var(--card);padding:20px;border-radius:12px;display:flex;gap:15px;align-items:flex-start">
+        <i class="fas fa-clock fa-2x" style="color:var(--accent)"></i>
+        <div>
+          <strong style="display:block;margin-bottom:8px;font-size:1.1em">What are your hours?</strong>
+          <p style="color:var(--muted)">We're open Monday-Friday 7AM-8PM, and weekends 8AM-6PM.</p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="data_clean.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

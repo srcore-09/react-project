@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact — FitPoint</title>
+  <link rel="stylesheet" href="styles.css">
+>  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-left">
+      <a class="logo" href="index.html">
+        <img src="assets/leaf.svg" alt="logo"/>
+        <i class="fas fa-seedling logo-icon" aria-hidden="true" style="color:var(--accent);margin-left:6px"></i>
+        <span>FitPoint</span>
+      </a>
+    </div>
+    <div class="nav-links">
+      <a href="index.html"><i class="fas fa-home"></i> Home</a>
+      <a href="menu.html"><i class="fas fa-utensils"></i> Menu</a>
+      <a href="gallery.html"><i class="fas fa-images"></i> Gallery</a>
+      <a href="services.html"><i class="fas fa-concierge-bell"></i> Services</a>
+      <a href="blog.html"><i class="fas fa-blog"></i> Blog</a>
+      <a href="team.html"><i class="fas fa-users"></i> Team</a>
+      <a href="faq.html"><i class="fas fa-question-circle"></i> FAQ</a>
+      <a href="contact.html"><i class="fas fa-envelope"></i> Contact</a>
+      <a href="cart.html" class="cta"><i class="fas fa-shopping-cart"></i> Cart</a>
+    </div>
+  </nav>
+
+  <main class="container">
+    <h1>Contact Us</h1>
+    <p style="color:var(--muted)">Have a question or want to partner with us? Send a message below.</p>
+    <form id="contact-form" style="margin-top:18px;display:flex;flex-direction:column;gap:12px;max-width:640px">
+      <div style="position:relative">
+        <i class="fas fa-user" style="position:absolute;left:12px;top:13px;color:var(--muted)"></i>
+        <input id="c-name" placeholder="Your name" required style="padding:12px 12px 12px 35px;border-radius:10px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:var(--white);width:100%">
+      </div>
+      <div style="position:relative">
+        <i class="fas fa-envelope" style="position:absolute;left:12px;top:13px;color:var(--muted)"></i>
+        <input id="c-email" placeholder="Email" required style="padding:12px 12px 12px 35px;border-radius:10px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:var(--white);width:100%">
+      </div>
+      <div style="position:relative">
+        <i class="fas fa-comment" style="position:absolute;left:12px;top:13px;color:var(--muted)"></i>
+        <textarea id="c-message" placeholder="Message" rows="6" style="padding:12px 12px 12px 35px;border-radius:10px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:var(--white);width:100%"></textarea>
+      </div>
+      <div>
+        <button type="submit" class="btn btn-primary"><i class="fas fa-paper-plane"></i> Send Message</button>
+      </div>
+    </form>
+    <div id="contact-status" style="margin-top:10px;color:var(--muted)"></div>
+  </main>
+
+  <script src="data_clean.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

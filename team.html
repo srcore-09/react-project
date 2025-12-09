@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Team — FitPoint</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-left">
+      <a class="logo" href="index.html">
+        <img src="assets/leaf.svg" alt="logo"/>
+        <i class="fas fa-seedling logo-icon" aria-hidden="true" style="color:var(--accent);margin-left:6px"></i>
+        <span>FitPoint</span>
+      </a>
+    </div>
+    <div class="nav-links">
+      <a href="index.html"><i class="fas fa-home"></i> Home</a>
+      <a href="menu.html"><i class="fas fa-utensils"></i> Menu</a>
+      <a href="gallery.html"><i class="fas fa-images"></i> Gallery</a>
+      <a href="services.html"><i class="fas fa-concierge-bell"></i> Services</a>
+      <a href="blog.html"><i class="fas fa-blog"></i> Blog</a>
+      <a href="team.html"><i class="fas fa-users"></i> Team</a>
+      <a href="faq.html"><i class="fas fa-question-circle"></i> FAQ</a>
+      <a href="contact.html"><i class="fas fa-envelope"></i> Contact</a>
+      <a href="cart.html" class="cta"><i class="fas fa-shopping-cart"></i> Cart</a>
+    </div>
+  </nav>
+
+  <main class="container">
+    <h1>Our Team</h1>
+    <p style="color:var(--muted)">Meet the people behind FitPoint.</p>
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:20px">
+      <div class="meal-card">
+        <div class="meal-frame">
+          <i class="fas fa-user-chef fa-4x" style="color:var(--accent)"></i>
+        </div>
+        <div class="meal-content">
+          <h3>Jane Chef</h3>
+          <p style="color:var(--muted)">Head Chef</p>
+          <div style="margin-top:10px">
+            <a href="#" style="color:var(--accent);margin:0 5px"><i class="fab fa-instagram"></i></a>
+            <a href="#" style="color:var(--accent);margin:0 5px"><i class="fab fa-twitter"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="meal-card">
+        <div class="meal-frame">
+          <i class="fas fa-apple-alt fa-4x" style="color:var(--accent)"></i>
+        </div>
+        <div class="meal-content">
+          <h3>Mike Nutrition</h3>
+          <p style="color:var(--muted)">Nutritionist</p>
+          <div style="margin-top:10px">
+            <a href="#" style="color:var(--accent);margin:0 5px"><i class="fab fa-linkedin"></i></a>
+            <a href="#" style="color:var(--accent);margin:0 5px"><i class="fab fa-twitter"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="meal-card">
+        <div class="meal-frame">
+          <i class="fas fa-chart-line fa-4x" style="color:var(--accent)"></i>
+        </div>
+        <div class="meal-content">
+          <h3>Alex Ops</h3>
+          <p style="color:var(--muted)">Operations</p>
+          <div style="margin-top:10px">
+            <a href="#" style="color:var(--accent);margin:0 5px"><i class="fab fa-linkedin"></i></a>
+            <a href="#" style="color:var(--accent);margin:0 5px"><i class="fab fa-twitter"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="data_clean.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
